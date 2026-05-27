@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymatgen
+torch
+numpy
+python-multipart
+mp-api
+groq
+httpx
